@@ -1,0 +1,138 @@
+body{
+    display: flex;
+    justify-content: center;
+
+}
+
+.addtask input{
+    height: 40px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+}
+
+button{
+    background-color: darkcyan;
+    color: white;
+    border-radius: 2px;
+    margin-left: 5px;
+    border-color: brown;
+}
+
+.addtask{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+}
+
+.table1{
+    padding: 10px;
+    background-color: aquamarine;
+    border: 5px solid black;
+    border-collapse: separate;
+    margin-top: 10px;
+    text-align: center;
+    width: 700px;
+}
+
+.table{
+    display: flex;
+    justify-content: center;
+}
+
+.button3{
+    margin-left: 150px;
+}
+
+.button3:hover{
+    background-color: pink;
+    color: black;
+}
+
+.button4:hover{
+    background-color: pink;
+    color: black;
+}
+
+.button:hover{
+    background-color: pink;
+    color: black;
+}
+
+.button-1{
+    appearance: none;
+    background-color: blue;
+    border-radius: 8px;
+    border-style: none;
+    box-shadow: 0px 4px 16px;
+    box-sizing: border-box;
+    color: wheat;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 13px 20px;
+
+}
+
+.button4{
+    margin-left: 20px;
+}
+
+.table1.result{
+    display: flex;
+    flex-direction: row;
+}
+
+.form{
+    background: lightblue;
+    padding: 25px 30px;
+    border-radius: 10px;
+    width: 400px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 0px 4px 8px;
+    position: relative;
+    margin: 0 auto;
+    gap: 12px 15px;
+    height: auto;
+    display: none;
+}
+
+.button-group{
+    grid-column: span 2;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.form-row{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-row label{
+    flex: 0 0 150px;
+    font-weight: bold;
+}
+
+.form-row input,
+.form-row select{
+    flex: 1;
+    padding: 6px 10px;
+    border-radius: 1px solid black;
+    border-radius: 4px;
+}
+
+
+
+
+
+
+
+
+
+

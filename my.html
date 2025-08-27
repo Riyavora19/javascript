@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="my.css">
+    <script src="my.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="main">
+        <h1>To Do List</h1>
+        <div class="addtask">
+            <button class="button-1" role="button" onclick="openform()" >Add Task</button>
+        </div>
+
+        <div class="table">
+            <table class="table1" id="table">
+            <thead>
+                <tr>
+                    <th class="th" id="name">Team Member</th>
+                    <th class="th" id="task">Task Description</th>
+                    <th class="th" id="priority1">Priority</th>
+                    <th class="th" id="date1">Duedate</th>
+                    <th class="th" id="action">Action</th>
+                </tr>
+            </thead>
+            <tbody id="tbody">
+
+            </tbody>
+            </table>
+        </div>
+         
+        <div id="hiddenform">
+        <div class="form" id="form" >
+           
+            <i class="fa-solid fa-square-xmark" style="display: flex; justify-content: right;"
+             id="closeform"  onclick="closeform()"></i>
+            
+           <div class="form-row">
+                <label for="" class="member">Member Name:</label>
+                <input type="text" id="membername"><br><br>
+           </div>
+           <div class="form-row">
+                <label for="">Task Description</label>
+                <input type="text" id="taskdescription"><br><br>
+           </div>
+           <div class="form-row">
+                <label for="">Priority</label>
+                <select name="" id="priority">
+                    <option value="High Priority">High Priority</option>
+                    <option value="Medium Priority">Medium Priority</option>
+                    <option value="Low Priority">Low Priority</option>
+                </select><br><br>
+           </div>
+           <div class="form-row">
+                <label for="">Date:</label><input type="date" id="date"><br><br>
+           </div>
+
+           <button class="button3" onclick="addtolist()">Add To List</button>
+           <button class="button4">Clear</button>
+        </div>
+        </div>
+
+       
+    </div>
+</body>
+</html>

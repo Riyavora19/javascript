@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Generator</title>
+    <script src="invoice.js"></script>
+    <link rel="stylesheet" href="invoice.css">
+</head>
+<body>
+   <div class="box">
+        <h2>Invoice</h2>
+
+        <h3>Company Details</h3>
+        <div class="row">
+            <label>Company Name</label>
+            <input type="text">
+            <label>GST Number</label>
+            <input type="text">
+        </div>
+        <div class="row">
+            <label>Email</label>
+            <input type="email">
+            <label>Phone</label>
+            <input type="number">
+        </div>
+        <div class="row">
+            <label>Company Adress</label>
+            <input type="text">
+        </div>
+
+        <h3>Customer Details</h3>
+        <div class="row">
+            <label>Customer Name</label>
+            <input type="text">
+            <label>Customer GST</label>
+            <input type="text">
+        </div>
+        <div class="row">
+            <label>Customer Email</label>
+            <input type="email">
+            <label>Customer Phone</label>
+            <input type="phone">
+        </div>
+        <div class="row">
+            <label>Customer Adress</label>
+            <input type="text">
+        </div>
+
+        
+
+        <h3>Product</h3>
+        <table>
+            <tr>
+                <th>Product Name</th>
+                <th>Qty</th>
+                <th>Price</th>
+                <th>Total</th>
+            </tr>
+            <tr>
+                <td><input type="text" placeholder="Product"></td>
+                <td><input type="number" value="0"></td>
+                <td><input type="number" value="0"></td>
+
+                <td><input type="number" value="0"></td>
+            </tr>
+        </table>
+
+        <div class="btn">
+            <button>Add Product</button>
+            <button>Save Pdf</button>
+
+        </div>
+
+        
+
+   </div>
+
+   
+   <!-- ✅ Include html2pdf -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <!-- ✅ Link to JS -->
+  <script src="invoice.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 100vh;
+    
+}
+
+.box{
+    width: 210mm;      
+    background: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    height: 600px;
+}
+
+h2{
+    margin: 0 0 20px;
+    background: darkmagenta;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 20px;
+}
+
+h3{
+    margin-top: 20px;
+    color: darkmagenta;
+    font-size: 18px;
+    border-bottom: 2px solid wheat;
+    padding-bottom: 5px;
+}
+
+.row{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.row label{
+    flex: 0.3;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.row input{
+    flex: 1;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th , table td{
+    border: 1px solid wheat;
+    padding: 8px;
+    text-align: center;
+}
+
+table th{
+    background: darkmagenta;
+    color: white;
+}
+
+.btn{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button{
+    background: darkmagenta;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    
+}
+
+button:hover{
+    background: white;
+    color: black;
+}
+
+
